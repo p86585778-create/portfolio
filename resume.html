@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyadarshini M | Professional Resume</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --color-bg: #0b0c10;
+            --color-card: #1f2833;
+            --color-primary: #66fcf1;
+            --color-text-primary: #ffffff;
+            --color-text-secondary: #c5c6c7;
+            --color-border: #45f3ff20;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text-primary);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            padding: 3rem 1.5rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .resume-container {
+            width: 100%;
+            max-width: 900px;
+            background: rgba(31, 40, 51, 0.45);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 3.5rem;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        /* Header Style */
+        .resume-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 2px solid var(--color-primary);
+            padding-bottom: 2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .header-left h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: #ffffff;
+            margin-bottom: 0.3rem;
+        }
+
+        .header-left h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.25rem;
+            color: var(--color-primary);
+            font-weight: 500;
+        }
+
+        .header-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--color-text-secondary);
+        }
+
+        .header-right a:hover {
+            color: var(--color-primary);
+        }
+
+        .header-right i {
+            width: 20px;
+            color: var(--color-primary);
+        }
+
+        /* Layout Grid */
+        .resume-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+        }
+
+        /* Section Standards */
+        .resume-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--color-primary);
+            border-bottom: 1px solid var(--color-border);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.2rem;
+        }
+
+        /* Work Experience & Education Timeline Items */
+        .timeline-item {
+            margin-bottom: 1.8rem;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.3rem;
+        }
+
+        .timeline-header h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .timeline-header .date {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--color-primary);
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .timeline-sub {
+            font-size: 0.92rem;
+            color: var(--color-text-secondary);
+            font-weight: 500;
+            margin-bottom: 0.8rem;
+        }
+
+        .timeline-item ul, .timeline-item p {
+            font-size: 0.9rem;
+            color: var(--color-text-secondary);
+            padding-left: 1.2rem;
+        }
+
+        .timeline-item li {
+            margin-bottom: 0.4rem;
+        }
+
+        /* Skill bars / tags */
+        .skill-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .skill-group h4 {
+            font-size: 0.95rem;
+            color: #ffffff;
+            margin-bottom: 0.6rem;
+            font-weight: 600;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            color: var(--color-text-secondary);
+            font-size: 0.82rem;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+        }
+
+        /* Certificate lines */
+        .cert-item {
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .cert-item h4 {
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .cert-item p {
+            font-size: 0.82rem;
+            color: var(--color-text-secondary);
+        }
+
+        /* Print Trigger floating button */
+        .print-btn {
+            position: fixed;
+            top: 2rem;
+            right: 2rem;
+            background: var(--color-primary);
+            color: var(--color-bg);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(102, 252, 241, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: all 0.3s ease;
+            z-index: 100;
+        }
+
+        .print-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 252, 241, 0.5);
+        }
+
+        /* --------------------------------------------------------------------------
+           PRINT-SPECIFIC CSS (Converts to White Page when printing)
+           -------------------------------------------------------------------------- */
+        @media print {
+            body {
+                background: #ffffff !important;
+                color: #1a1a1a !important;
+                padding: 0 !important;
+            }
+
+            .resume-container {
+                background: transparent !important;
+                border: none !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+                max-width: 100% !important;
+            }
+
+            .resume-header {
+                border-bottom: 2px solid #000000 !important;
+            }
+
+            .header-left h1 {
+                color: #000000 !important;
+            }
+
+            .header-left h2, .section-title, .timeline-header .date {
+                color: #1a1a1a !important;
+            }
+
+            .header-right, .timeline-sub, .timeline-item ul, .timeline-item p, .skill-tag, .cert-item p {
+                color: #333333 !important;
+            }
+
+            .skill-tag {
+                background: #f0f0f0 !important;
+                border: 1px solid #d3d3d3 !important;
+            }
+
+            .print-btn {
+                display: none !important;
+            }
+
+            .header-right a {
+                text-decoration: none !important;
+                color: #333333 !important;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body {
+                padding: 1.5rem 1rem;
+            }
+
+            .resume-container {
+                padding: 2rem 1.5rem;
+            }
+
+            .resume-header {
+                flex-direction: column;
+                gap: 1.5rem;
+                align-items: flex-start;
+            }
+
+            .header-right {
+                align-items: flex-start;
+            }
+
+            .resume-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .print-btn {
+                top: auto;
+                bottom: 2rem;
+                right: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <button class="print-btn" onclick="window.print()">
+        <i class="fa-solid fa-print"></i> Print / Save PDF
+    </button>
+
+    <div class="resume-container">
+        
+        <!-- Header -->
+        <header class="resume-header">
+            <div class="header-left">
+                <h1>Priyadarshini M</h1>
+                <h2>EEE Student | Generative AI Enthusiast | Python Developer</h2>
+            </div>
+            <div class="header-right">
+                <span><i class="fa-solid fa-envelope"></i> priyadarshini.m@email.com</span>
+                <span><i class="fa-brands fa-linkedin"></i> linkedin.com/in/priyadarshini-m</span>
+                <span><i class="fa-brands fa-github"></i> github.com/priyadarshini-m</span>
+                <span><i class="fa-solid fa-phone"></i> +91 98765 43210</span>
+                <span><i class="fa-solid fa-location-dot"></i> Coimbatore, Tamil Nadu, India</span>
+            </div>
+        </header>
+
+        <!-- Main Grid -->
+        <div class="resume-grid">
+            
+            <!-- Left Column: Details -->
+            <div class="grid-left">
+                
+                <!-- Objective -->
+                <section class="resume-section">
+                    <h3 class="section-title">Professional Summary</h3>
+                    <p style="font-size: 0.92rem; color: var(--color-text-secondary);">
+                        Enthusiastic and details-driven Electrical and Electronics Engineering student combining hardware fundamentals with extensive programming and AI modeling expertise. Experienced in developing Generative AI applications, custom Retrieval-Augmented Generation (RAG) models, Python automation routines, and micro-controller circuit interfaces. Excellent analytical problem-solver seeking internship and project deployment roles.
+                    </p>
+                </section>
+
+                <!-- Education -->
+                <section class="resume-section">
+                    <h3 class="section-title">Education</h3>
+                    <div class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>B.E. in Electrical & Electronics Engineering</h3>
+                            <span class="date">2023 - Present</span>
+                        </div>
+                        <div class="timeline-sub">PSG College of Technology, Coimbatore (Placeholder)</div>
+                        <p>Currently maintaining a CGPA of 8.7/10. Active participant in technical robotics societies and hackathons. Relevant coursework: Circuit Analysis, Microcontrollers, Analog Electronics, Python Software Architectures, Logic Design.</p>
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section class="resume-section">
+                    <h3 class="section-title">Key Projects</h3>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>EduBot AI - EEE Study Assistant</h3>
+                            <span class="date">Generative AI</span>
+                        </div>
+                        <div class="timeline-sub">Llama-3 | LangChain | Vector DB | Python</div>
+                        <ul>
+                            <li>Designed and deployed a custom Retrieval-Augmented Generation chatbot tailored to engineering syllabus materials.</li>
+                            <li>Engineered advanced prompt strategies to produce detailed mathematical proofs and circuit diagrams step-by-step.</li>
+                            <li>Implemented dynamic vector-store caching, reducing API query latency by 35%.</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>Smart Grid IoT Node</h3>
+                            <span class="date">Electronics</span>
+                        </div>
+                        <div class="timeline-sub">ESP32 | MQTT | C++ | Sensors</div>
+                        <ul>
+                            <li>Designed a physical sensor circuit board measuring AC load current, voltage, and power factors safely.</li>
+                            <li>Programmed the ESP32 micro-processor firmware to stream real-time data using the lightweight MQTT protocol.</li>
+                            <li>Connected telemetry payload to an interactive web dashboard with emergency circuit-breaking thresholds.</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>ElectroPy - Nodal Mesh Circuit Solver</h3>
+                            <span class="date">Python Development</span>
+                        </div>
+                        <div class="timeline-sub">Python | SymPy | Tkinter | Matplotlib</div>
+                        <ul>
+                            <li>Built an interactive graphical simulator for visual schematic drafting and circuit analysis.</li>
+                            <li>Coded mathematical equations solving system meshes based on Kirchhoff's Laws dynamically.</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Sidebar -->
+            <div class="grid-right">
+                
+                <!-- Skills -->
+                <section class="resume-section">
+                    <h3 class="section-title">Skills</h3>
+                    
+                    <div class="skill-group">
+                        <h4>Generative AI & Data</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">LLMs (GPT, Llama)</span>
+                            <span class="skill-tag">LangChain</span>
+                            <span class="skill-tag">RAG Architecture</span>
+                            <span class="skill-tag">Vector DBs</span>
+                            <span class="skill-tag">Prompt Engineering</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4>Programming & Software</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python 3</span>
+                            <span class="skill-tag">C / C++</span>
+                            <span class="skill-tag">OpenCV (Vision)</span>
+                            <span class="skill-tag">NumPy & Pandas</span>
+                            <span class="skill-tag">Git / GitHub</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4>Hardware & Electronics</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Circuit Designing</span>
+                            <span class="skill-tag">ESP32 / Arduino</span>
+                            <span class="skill-tag">IoT Protocols</span>
+                            <span class="skill-tag">Simulink & MATLAB</span>
+                            <span class="skill-tag">PCB Layout Drafting</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4>Creative Tools</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Adobe Photoshop</span>
+                            <span class="skill-tag">Illustrator Vector</span>
+                            <span class="skill-tag">Generative UI</span>
+                            <span class="skill-tag">70+ WPM Typing</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Certifications -->
+                <section class="resume-section">
+                    <h3 class="section-title">Certifications</h3>
+                    
+                    <div class="cert-item">
+                        <h4>Generative AI Specialist</h4>
+                        <p>Google & DeepLearning.AI</p>
+                    </div>
+
+                    <div class="cert-item">
+                        <h4>Python Programming Associate</h4>
+                        <p>Python Institute Certification</p>
+                    </div>
+
+                    <div class="cert-item">
+                        <h4>MATLAB EEE Specialization</h4>
+                        <p>MathWorks Authorized Credential</p>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

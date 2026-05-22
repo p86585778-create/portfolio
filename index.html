@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyadarshini M | EEE & Generative AI Portfolio</title>
+    <meta name="description" content="Personal portfolio of Priyadarshini M, EEE Student, Generative AI Enthusiast, and Python Developer. Explore EEE circuits, AI models, and custom designs.">
+    <meta name="keywords" content="Priyadarshini M, EEE Student, Generative AI, Python, Photoshop, Electronic Circuits, AI Portfolio, Electrical Engineering">
+    <meta name="author" content="Priyadarshini M">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Priyadarshini M | EEE & Generative AI Portfolio">
+    <meta property="og:description" content="Futuristic and responsive portfolio showcasing projects in Generative AI, Python programming, and Electrical Engineering.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Neural Net / Circuit Effect -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scrollProgress"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo">
+                <span class="logo-accent">&lt;</span>PM<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active" id="nav-home">Home</a>
+                <a href="#about" class="nav-link" id="nav-about">About</a>
+                <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
+                <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+                <a href="#education" class="nav-link" id="nav-edu">Education & Experience</a>
+                <a href="#certificates" class="nav-link" id="nav-certs">Certificates</a>
+                <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="resume.html" target="_blank" class="btn btn-secondary resume-btn" id="resumeBtn">
+                    <i class="fa-solid fa-file-invoice"></i> Resume
+                </a>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="status-badge scroll-reveal" id="statusBadge">
+                    <span class="pulse-dot"></span>
+                    <span>Ready for Internships & Projects</span>
+                </div>
+                
+                <h1 class="hero-title scroll-reveal" id="heroTitle">
+                    Hi, I'm <span class="highlight-text">Priyadarshini M</span>
+                </h1>
+                
+                <h2 class="hero-subtitle scroll-reveal" id="heroSubtitle">
+                    <span class="typewriter" id="typewriter" data-words='["EEE Student", "Generative AI Enthusiast", "Python Developer", "UI Designer"]'></span>
+                    <span class="cursor">|</span>
+                </h2>
+                
+                <p class="hero-description scroll-reveal" id="heroDesc">
+                    Bridging the gap between physical electrical systems and intelligent neural algorithms. Passionate about designing robust hardware circuits, developing Python intelligence, and engineering custom generative AI workflows.
+                </p>
+                
+                <div class="hero-cta scroll-reveal" id="heroCta">
+                    <a href="#projects" class="btn btn-primary" id="exploreBtn">
+                        Explore My Work <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline" id="contactBtn">
+                        Get In Touch <i class="fa-regular fa-envelope"></i>
+                    </a>
+                </div>
+
+                <div class="hero-socials scroll-reveal" id="heroSocials">
+                    <a href="https://github.com" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:priyadarshini.m@email.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-graphic scroll-reveal" id="heroGraphic">
+                <div class="circuit-container">
+                    <div class="glow-orb"></div>
+                    <div class="glowing-core">
+                        <i class="fa-solid fa-microchip core-icon"></i>
+                    </div>
+                    <!-- Cybernetic circles -->
+                    <div class="circle circle-1"></div>
+                    <div class="circle circle-2"></div>
+                    <div class="circle circle-3"></div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" id="scrollIndicator" aria-label="Scroll Down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrows">
+                    <span></span>
+                    <span></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">&lt;01. Profile/&gt;</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text scroll-reveal">
+                        <h3>Fusing Electronics with Artificial Intelligence</h3>
+                        <p>
+                            I am a highly motivated **Electrical and Electronics Engineering (EEE)** student with an intense fascination for the digital revolution. While my academic core empowers me to understand energy, systems control, and physical circuits, my self-driven passion has guided me deep into **Python programming**, **Generative AI applications**, and digital content creation.
+                        </p>
+                        <p>
+                            I thrive on solving multi-disciplinary problems. Whether it's training custom LLM architectures for engineering assistance, coding control loops in Python, automating PCB inspections using Computer Vision, or designing digital visual layouts, I aim for high engineering precision and modern visual style.
+                        </p>
+                        
+                        <div class="about-info-chips">
+                            <span class="info-chip"><i class="fa-solid fa-bolt text-primary"></i> EEE Fundamentals</span>
+                            <span class="info-chip"><i class="fa-solid fa-brain text-accent"></i> GenAI Engineering</span>
+                            <span class="info-chip"><i class="fa-solid fa-code text-success"></i> Python Automation</span>
+                            <span class="info-chip"><i class="fa-solid fa-palette text-warning"></i> Creative Photoshop</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats scroll-reveal">
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-brain"></i></div>
+                            <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">GenAI Workflows</p>
+                        </div>
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+                            <span class="stat-number" data-target="25">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Python Projects</p>
+                        </div>
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Circuit Prototypes</p>
+                        </div>
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-keyboard"></i></div>
+                            <span class="stat-number" data-target="70">0</span><span class="stat-plus">+</span>
+                            <p class="stat-label">Typing WPM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">&lt;02. Expertise/&gt;</span>
+                    <h2 class="section-title">Technical Arsenal</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Left: Skill Categories with Interactive Progress -->
+                    <div class="skills-category-container scroll-reveal">
+                        <div class="glass-card skills-cat-card">
+                            <h3 class="category-title"><i class="fa-solid fa-gears text-primary"></i> Software & Intelligence</h3>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Generative AI (LLMs, RAG, Prompt Engineering)</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 0%" data-width="90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python Programming (Core, NumPy, Pandas, OpenCV)</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 0%" data-width="85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">AI Design Tools & Photoshop (UI, Concept Art)</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 0%" data-width="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category-container scroll-reveal">
+                        <div class="glass-card skills-cat-card">
+                            <h3 class="category-title"><i class="fa-solid fa-microchip text-accent"></i> Engineering & Hardware</h3>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Electronic Circuits & IoT Design (ESP32, Arduino)</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 0%" data-width="75%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Professional Typing Skills & Documentation (70+ WPM)</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 0%" data-width="95%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Analytical Problem Solving & Math Foundations</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 0%" data-width="88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Additional Grid with Tech Pills for visual pop -->
+                <div class="tech-pills-container scroll-reveal">
+                    <span class="pill-label">Specializations:</span>
+                    <div class="pills-grid">
+                        <span class="tech-pill"><i class="fa-brands fa-python"></i> Python 3</span>
+                        <span class="tech-pill"><i class="fa-solid fa-bolt"></i> Circuit Simulation</span>
+                        <span class="tech-pill"><i class="fa-solid fa-robot"></i> Prompt Engineering</span>
+                        <span class="tech-pill"><i class="fa-solid fa-bezier-curve"></i> Vector Graphics</span>
+                        <span class="tech-pill"><i class="fa-solid fa-server"></i> REST APIs</span>
+                        <span class="tech-pill"><i class="fa-solid fa-brain"></i> OpenAI & HuggingFace</span>
+                        <span class="tech-pill"><i class="fa-solid fa-sliders"></i> Microcontrollers</span>
+                        <span class="tech-pill"><i class="fa-solid fa-keyboard"></i> Technical Writing</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">&lt;03. Showroom/&gt;</span>
+                    <h2 class="section-title">Selected Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <!-- Project Filters -->
+                <div class="project-filters scroll-reveal" id="projectFilters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai">Generative AI</button>
+                    <button class="filter-btn" data-filter="python">Python Dev</button>
+                    <button class="filter-btn" data-filter="electronics">Electronics</button>
+                    <button class="filter-btn" data-filter="creative">Creative Design</button>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projectsGrid">
+                    
+                    <!-- Project 1: AI (EduBot AI) -->
+                    <div class="project-card-wrapper scroll-reveal" data-category="ai">
+                        <div class="glass-card project-card">
+                            <div class="project-img-container">
+                                <div class="project-neon-glow" style="background: radial-gradient(circle, rgba(0, 242, 254, 0.4) 0%, transparent 70%);"></div>
+                                <i class="fa-solid fa-graduation-cap project-visual-icon"></i>
+                                <span class="project-badge">Generative AI</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">EduBot AI - EEE Study Assistant</h3>
+                                <p class="project-desc">
+                                    Developed a custom RAG (Retrieval-Augmented Generation) chatbot specialized in college level EEE concepts, powered by Llama-3 and LangChain to give step-by-step math proofs.
+                                </p>
+                                <div class="project-tags">
+                                    <span>Python</span>
+                                    <span>LangChain</span>
+                                    <span>Llama-3</span>
+                                    <span>Streamlit</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="p-link"><i class="fa-brands fa-github"></i> Code</a>
+                                    <a href="#" class="p-link demo-link"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Python (ElectroPy Simulator) -->
+                    <div class="project-card-wrapper scroll-reveal" data-category="python">
+                        <div class="glass-card project-card">
+                            <div class="project-img-container">
+                                <div class="project-neon-glow" style="background: radial-gradient(circle, rgba(185, 0, 255, 0.4) 0%, transparent 70%);"></div>
+                                <i class="fa-solid fa-calculator project-visual-icon text-accent"></i>
+                                <span class="project-badge">Python Dev</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">ElectroPy circuit solver</h3>
+                                <p class="project-desc">
+                                    An interactive desktop application built in Python that models Kirchhoff's Laws visually, solving complex nodal mesh equations and displaying current flows.
+                                </p>
+                                <div class="project-tags">
+                                    <span>Python 3</span>
+                                    <span>Tkinter</span>
+                                    <span>SymPy</span>
+                                    <span>Matplotlib</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="p-link"><i class="fa-brands fa-github"></i> Code</a>
+                                    <a href="#" class="p-link demo-link"><i class="fa-solid fa-up-right-from-square"></i> Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Electronics (Smart Grid IoT Node) -->
+                    <div class="project-card-wrapper scroll-reveal" data-category="electronics">
+                        <div class="glass-card project-card">
+                            <div class="project-img-container">
+                                <div class="project-neon-glow" style="background: radial-gradient(circle, rgba(46, 213, 115, 0.4) 0%, transparent 70%);"></div>
+                                <i class="fa-solid fa-bolt project-visual-icon text-success"></i>
+                                <span class="project-badge">Electronics</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">Smart Grid Energy IoT Node</h3>
+                                <p class="project-desc">
+                                    Designed an ESP32 micro-circuit system that measures local AC parameters safely and transmits real-time telemetry via MQTT to a graphical cloud monitoring dashboard.
+                                </p>
+                                <div class="project-tags">
+                                    <span>ESP32</span>
+                                    <span>MQTT</span>
+                                    <span>C++</span>
+                                    <span>Circuit Design</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="p-link"><i class="fa-brands fa-github"></i> Schematics</a>
+                                    <a href="#" class="p-link demo-link"><i class="fa-solid fa-up-right-from-square"></i> Demo Video</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: AI (CircuitMind AI) -->
+                    <div class="project-card-wrapper scroll-reveal" data-category="ai">
+                        <div class="glass-card project-card">
+                            <div class="project-img-container">
+                                <div class="project-neon-glow" style="background: radial-gradient(circle, rgba(0, 242, 254, 0.4) 0%, transparent 70%);"></div>
+                                <i class="fa-solid fa-microchip project-visual-icon"></i>
+                                <span class="project-badge">AI Application</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">CircuitMind AI - Code Generator</h3>
+                                <p class="project-desc">
+                                    Fine-tuned an open-source LLM specifically to map English natural language hardware demands into complete, compiling Arduino sketches and wiring logs.
+                                </p>
+                                <div class="project-tags">
+                                    <span>HuggingFace</span>
+                                    <span>Streamlit</span>
+                                    <span>Arduino</span>
+                                    <span>OpenAI API</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="p-link"><i class="fa-brands fa-github"></i> Code</a>
+                                    <a href="#" class="p-link demo-link"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Creative (Cybernetic Art & Brand) -->
+                    <div class="project-card-wrapper scroll-reveal" data-category="creative">
+                        <div class="glass-card project-card">
+                            <div class="project-img-container">
+                                <div class="project-neon-glow" style="background: radial-gradient(circle, rgba(255, 71, 87, 0.4) 0%, transparent 70%);"></div>
+                                <i class="fa-solid fa-palette project-visual-icon text-danger"></i>
+                                <span class="project-badge">Creative Design</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">Cybernetic EEE Visual Branding</h3>
+                                <p class="project-desc">
+                                    Created a comprehensive, high-resolution aesthetic brand kit for a technical symposium, blending circuit pathways, futuristic neon vectors, and neural nets.
+                                </p>
+                                <div class="project-tags">
+                                    <span>Photoshop</span>
+                                    <span>Illustrator</span>
+                                    <span>Stable Diffusion</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="p-link demo-link"><i class="fa-solid fa-images"></i> Art Gallery</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Python (CV PCB Fault Finder) -->
+                    <div class="project-card-wrapper scroll-reveal" data-category="python">
+                        <div class="glass-card project-card">
+                            <div class="project-img-container">
+                                <div class="project-neon-glow" style="background: radial-gradient(circle, rgba(185, 0, 255, 0.4) 0%, transparent 70%);"></div>
+                                <i class="fa-solid fa-eye project-visual-icon text-accent"></i>
+                                <span class="project-badge">Python Dev</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">Computer Vision PCB Fault Inspector</h3>
+                                <p class="project-desc">
+                                    A Python tool leveraging OpenCV image arithmetic to isolate trace cracks, solder bridges, and component displacements on bare PCBs using template matching.
+                                </p>
+                                <div class="project-tags">
+                                    <span>Python 3</span>
+                                    <span>OpenCV</span>
+                                    <span>NumPy</span>
+                                    <span>Image Processing</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="p-link"><i class="fa-brands fa-github"></i> Code</a>
+                                    <a href="#" class="p-link demo-link"><i class="fa-solid fa-up-right-from-square"></i> Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Experience Timeline -->
+        <section id="education" class="edu-exp-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">&lt;04. Timeline/&gt;</span>
+                    <h2 class="section-title">Education & Journey</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Item 1: College (EEE Student) -->
+                    <div class="timeline-item left scroll-reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023 - Present</div>
+                        <div class="glass-card timeline-card">
+                            <span class="timeline-badge edu">Education</span>
+                            <h3>Bachelor of Engineering (B.E.) - EEE</h3>
+                            <h4>PSG College of Technology, Coimbatore <span class="timeline-loc">(Placeholder College)</span></h4>
+                            <p>
+                                Currently pursuing a degree in **Electrical & Electronics Engineering**. Core areas of study include Circuit Theory, Analog/Digital Systems, Linear ICs, Electromagnetic Fields, Microprocessors, and Object-Oriented Programming. 
+                            </p>
+                            <div class="timeline-footer">
+                                <span><i class="fa-solid fa-award"></i> CGPA: 8.7/10</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2: GenAI Training & AI Experience -->
+                    <div class="timeline-item right scroll-reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2025</div>
+                        <div class="glass-card timeline-card">
+                            <span class="timeline-badge exp">Training & Projects</span>
+                            <h3>Generative AI & LLM Engineer Training</h3>
+                            <h4>Supervised Technical Training Program & Internships</h4>
+                            <p>
+                                Completed rigorous specialization on building custom agents, RAG, prompt engineering models, and deploying HuggingFace models. Successfully built and implemented real-world AI applications including RAG search mechanisms and schema extraction.
+                            </p>
+                            <div class="timeline-footer">
+                                <span><i class="fa-solid fa-certificate"></i> Certified LLM Architect</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Workshop Participation -->
+                    <div class="timeline-item left scroll-reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024</div>
+                        <div class="glass-card timeline-card">
+                            <span class="timeline-badge wrk">Workshops</span>
+                            <h3>Advanced Technical Workshops</h3>
+                            <h4>Embedded Systems & Microcontroller Symposia</h4>
+                            <p>
+                                Participated actively in hands-on workshops on ESP32 programming, firmware implementation, and sensory IoT nodes. Presented a circuit modeling layout during a state-level robotics meet.
+                            </p>
+                            <div class="timeline-footer">
+                                <span><i class="fa-solid fa-users"></i> Hardware Integration Hackathon</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">&lt;05. Credentials/&gt;</span>
+                    <h2 class="section-title">Certificates & Badges</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="certs-grid">
+                    <!-- Certificate 1 -->
+                    <div class="glass-card cert-card scroll-reveal">
+                        <div class="cert-glowing-back"></div>
+                        <div class="cert-header">
+                            <i class="fa-solid fa-medal cert-gold-icon"></i>
+                            <span class="cert-issuer">Google & DeepLearning.AI</span>
+                        </div>
+                        <h3 class="cert-name">Generative AI Specialist Certification</h3>
+                        <p class="cert-desc">
+                            Validates comprehensive knowledge in Prompt Engineering, Large Language Models fine-tuning, RAG frameworks, and building AI agents for industrial deployment.
+                        </p>
+                        <div class="cert-footer">
+                            <span class="cert-id">ID: G-AI-7749B</span>
+                            <a href="#" class="cert-verify-btn">Verify Credential <i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="glass-card cert-card scroll-reveal">
+                        <div class="cert-glowing-back"></div>
+                        <div class="cert-header">
+                            <i class="fa-solid fa-medal cert-gold-icon"></i>
+                            <span class="cert-issuer">Python Institute</span>
+                        </div>
+                        <h3 class="cert-name">Python Programming Associate</h3>
+                        <p class="cert-desc">
+                            Attained formal qualification in structural programming, object-oriented concepts, math libraries (NumPy, Matplotlib), and advanced scripting routines.
+                        </p>
+                        <div class="cert-footer">
+                            <span class="cert-id">ID: PY-PRO-4421</span>
+                            <a href="#" class="cert-verify-btn">Verify Credential <i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="glass-card cert-card scroll-reveal">
+                        <div class="cert-glowing-back"></div>
+                        <div class="cert-header">
+                            <i class="fa-solid fa-medal cert-gold-icon"></i>
+                            <span class="cert-issuer">MathWorks</span>
+                        </div>
+                        <h3 class="cert-name">MATLAB & Simulink EEE Specialization</h3>
+                        <p class="cert-desc">
+                            Authorized skill credential in modeling electric machines, grid topologies, and testing closed-loop controls via dynamic simulation models.
+                        </p>
+                        <div class="cert-footer">
+                            <span class="cert-id">ID: MAT-EEE-3921</span>
+                            <a href="#" class="cert-verify-btn">Verify Credential <i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">&lt;06. Connect/&gt;</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Left: Interactive Contact Node Links -->
+                    <div class="contact-info-container scroll-reveal">
+                        <h3>Initiate Connection</h3>
+                        <p>
+                            Whether you're looking to hire an adaptive intern for EEE/Software domains, collaborate on a generative AI application, or discuss physical electrical projects, drop a line! I will get back to you within 24 hours.
+                        </p>
+                        
+                        <div class="contact-cards">
+                            <div class="glass-card contact-detail-card">
+                                <div class="c-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="c-detail-text">
+                                    <span class="c-label">Email</span>
+                                    <a href="mailto:priyadarshini.m@email.com" class="c-value">priyadarshini.m@email.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="glass-card contact-detail-card">
+                                <div class="c-detail-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <div class="c-detail-text">
+                                    <span class="c-label">LinkedIn</span>
+                                    <a href="https://linkedin.com" target="_blank" class="c-value">linkedin.com/in/priyadarshini-m</a>
+                                </div>
+                            </div>
+
+                            <div class="glass-card contact-detail-card">
+                                <div class="c-detail-icon"><i class="fa-brands fa-github"></i></div>
+                                <div class="c-detail-text">
+                                    <span class="c-label">GitHub</span>
+                                    <a href="https://github.com" target="_blank" class="c-value">github.com/priyadarshini-m</a>
+                                </div>
+                            </div>
+
+                            <div class="glass-card contact-detail-card">
+                                <div class="c-detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="c-detail-text">
+                                    <span class="c-label">Phone</span>
+                                    <span class="c-value">+91 98765 43210 <span class="placeholder-tag">(Placeholder)</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Glassmorphic Interactive Contact Form -->
+                    <div class="contact-form-container scroll-reveal">
+                        <div class="glass-card form-card">
+                            <div class="form-header">
+                                <span class="form-status-indicator"></span>
+                                <span>SECURE TERMINAL PORT: ENCRYPTED</span>
+                            </div>
+                            
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <input type="text" id="formName" required class="form-input" placeholder=" ">
+                                    <label for="formName" class="form-label">Full Name</label>
+                                    <span class="input-glow-bar"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <input type="email" id="formEmail" required class="form-input" placeholder=" ">
+                                    <label for="formEmail" class="form-label">Email Address</label>
+                                    <span class="input-glow-bar"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="text" id="formSubject" required class="form-input" placeholder=" ">
+                                    <label for="formSubject" class="form-label">Subject</label>
+                                    <span class="input-glow-bar"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <textarea id="formMessage" required class="form-input text-area" placeholder=" " rows="4"></textarea>
+                                    <label for="formMessage" class="form-label">Your Message</label>
+                                    <span class="input-glow-bar"></span>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-block form-submit-btn" id="formSubmitBtn">
+                                    <span>Send Transmission</span> <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </form>
+                            
+                            <!-- Custom Modal / Status inside form -->
+                            <div class="terminal-response" id="terminalResponse">
+                                <div class="terminal-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="terminal-title">system_log.sh</span>
+                                </div>
+                                <div class="terminal-body" id="terminalBody">
+                                    <!-- Dynamic text outputted by JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-accent">&lt;</span>PM<span class="logo-accent">/&gt;</span>
+                    </a>
+                    <p>Fusing EEE Hardware Engineering with Generative AI Software Systems.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                </div>
+                <div class="footer-socials">
+                    <h4>Social Networks</h4>
+                    <div class="f-social-grid">
+                        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:priyadarshini.m@email.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Priyadarshini M. All rights reserved. Designed with custom futuristic CSS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Trigger -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
